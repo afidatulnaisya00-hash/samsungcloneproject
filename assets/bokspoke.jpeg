@@ -1,0 +1,7 @@
+<svg id="Icon_BESPOKE" xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+  <rect id="Container" width="72" height="72" fill="none"/>
+  <g id="Icon" transform="translate(12.021 2.253)">
+    <path id="fill" d="M23.668,65.364V39.443H45.081V65.364ZM0,64.987V0H22.544V64.987Z" transform="translate(0.735 1.131)" opacity="0.1"/>
+    <path id="line" d="M0,67.621V0H47.338V67.621ZM45.081,65.37V42.829H24.8V65.37Zm-42.823,0H22.541V2.257H2.258Zm42.823-24.8V2.257H24.8V40.572Z"/>
+  </g>
+</svg>
